@@ -118,6 +118,38 @@ footer p {
   .hero {
     padding: 40px 16px;
   }
+  /* Label Teknologi & Tombol Kartu Proyek */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.tag {
+  background-color: #e2e8f0;
+  color: #0f2b5b;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.btn-proyek {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 16px;
+  background-color: #0f2b5b;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.btn-proyek:hover {
+  background-color: #1e4e8c;
+}
 
   .foto-profil {
     width: 115px;
