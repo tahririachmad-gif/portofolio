@@ -113,3 +113,34 @@ footer p {
   border: 3px solid #ffffff;
   margin-bottom: 16px;
 }
+/* Tampilan Responsif untuk Layar HP */
+@media (max-width: 600px) {
+  .hero {
+    padding: 40px 16px;
+  }
+
+  .foto-profil {
+    width: 115px;
+    height: 115px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  section {
+    padding: 32px 16px;
+  }
+
+  .btn, .btn-kontak {
+    display: inline-block;
+    width: 100%;
+    max-width: 260px;
+    text-align: center;
+    margin: 6px 0;
+  }
+}
