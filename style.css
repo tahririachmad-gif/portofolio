@@ -113,12 +113,8 @@ footer p {
   border: 3px solid #ffffff;
   margin-bottom: 16px;
 }
-/* Tampilan Responsif untuk Layar HP */
-@media (max-width: 600px) {
-  .hero {
-    padding: 40px 16px;
-  }
-  /* Label Teknologi & Tombol Kartu Proyek */
+
+/* Label Teknologi & Tombol Kartu Proyek */
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -150,6 +146,12 @@ footer p {
 .btn-proyek:hover {
   background-color: #1e4e8c;
 }
+
+/* Tampilan Responsif untuk Layar HP */
+@media (max-width: 600px) {
+  .hero {
+    padding: 40px 16px;
+  }
 
   .foto-profil {
     width: 115px;
